@@ -1,0 +1,2 @@
+node_modules\r\ndist\r\n.env\r\ncoverage\r\n
+node_modules\r\ndist\r\n*.db\r\n
